@@ -1,0 +1,1759 @@
+{
+  "week": "2026-12-07",
+  "chart_type": "new",
+  "chart_label": "新歌榜",
+  "limit": 100,
+  "generated_at": "2026-12-07T09:41:25Z",
+  "source_platforms": [
+    "kugou",
+    "netease",
+    "qq"
+  ],
+  "item_count": 100,
+  "items": [
+    {
+      "rank": 1,
+      "title": "成全",
+      "artists": [
+        "江辰"
+      ],
+      "score": 2.28,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 1
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 2
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "生如歌",
+      "artists": [
+        "周深"
+      ],
+      "score": 1.728,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 34
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 17
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 36
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "譬如我 (枕头下发霉的梦)",
+      "artists": [
+        "洛天依Official",
+        "姜洄"
+      ],
+      "score": 1.696,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 6
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 31
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 54
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "25°C",
+      "artists": [
+        "万妮达Vinida Weng"
+      ],
+      "score": 1.584,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 7
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 7
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 91
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "慌啥子嘛",
+      "artists": [
+        "赵本山"
+      ],
+      "score": 1.552,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 4
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "心动一半",
+      "artists": [
+        "Gareth.T"
+      ],
+      "score": 1.512,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 5
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "10000小时",
+      "artists": [
+        "TizzyT"
+      ],
+      "score": 1.504,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 2
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 12
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "侥心（感受不到我的痛苦）",
+      "artists": [
+        "王唯旖"
+      ],
+      "score": 1.472,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 6
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 12
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "该怎么写我",
+      "artists": [
+        "白小白"
+      ],
+      "score": 1.424,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 11
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 13
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "该怎么写我",
+      "artists": [
+        "沈才华"
+      ],
+      "score": 1.416,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 76
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 25
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 25
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "title": "白日梦醒",
+      "artists": [
+        "周太初"
+      ],
+      "score": 1.4,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 22
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "title": "小熊（依然依然）",
+      "artists": [
+        "金志文"
+      ],
+      "score": 1.36,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 30
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "title": "人质宝贝",
+      "artists": [
+        "丁程鑫"
+      ],
+      "score": 1.36,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 3
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 29
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "title": "燕子",
+      "artists": [
+        "徐佳莹"
+      ],
+      "score": 1.36,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 18
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 14
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "title": "声音的隐喻",
+      "artists": [
+        "徐佳莹"
+      ],
+      "score": 1.336,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 19
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 16
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "title": "Kiss My Soul (I want you kiss kiss)",
+      "artists": [
+        "Viik潘唯奇"
+      ],
+      "score": 1.32,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 10
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 27
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "title": "一壶沸水 (Live)",
+      "artists": [
+        "薛之谦"
+      ],
+      "score": 1.24,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 12
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 35
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "title": "百年好合",
+      "artists": [
+        "徐佳莹"
+      ],
+      "score": 1.216,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 29
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 21
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "title": "再唱梅花谣",
+      "artists": [
+        "李玉刚"
+      ],
+      "score": 1.16,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 56
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "title": "MR.SAYLESS",
+      "artists": [
+        "THOME",
+        "黄格雷"
+      ],
+      "score": 1.056,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 16
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 54
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "title": "番茄花",
+      "artists": [
+        "呆呆破"
+      ],
+      "score": 1.048,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 33
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 38
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "title": "慌啥子嘛 (合唱版)",
+      "artists": [
+        "赵本山",
+        "赵大牛",
+        "球球"
+      ],
+      "score": 1.04,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 22
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 50
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "title": "心房",
+      "artists": [
+        "陈卓璇"
+      ],
+      "score": 1.016,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 34
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 41
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "title": "雨中雨 (Live)",
+      "artists": [
+        "黄子弘凡"
+      ],
+      "score": 0.992,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 40
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 38
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "title": "好不容易 (live)",
+      "artists": [
+        "毛不易",
+        "曾沛慈"
+      ],
+      "score": 0.96,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 13
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 69
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "title": "暗语",
+      "artists": [
+        "蒲熠星",
+        "邹沛沛"
+      ],
+      "score": 0.96,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 58
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 24
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "title": "这个冬天慢点冷吧",
+      "artists": [
+        "Zzh",
+        "李毅恩Lye"
+      ],
+      "score": 0.936,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 35
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 50
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "title": "万物灵 (Live)",
+      "artists": [
+        "周深"
+      ],
+      "score": 0.896,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 60
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 30
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "title": "不能成情人",
+      "artists": [
+        "邓岳章"
+      ],
+      "score": 0.856,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 49
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 46
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "title": "晚风",
+      "artists": [
+        "鹿晗"
+      ],
+      "score": 0.84,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 49
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 48
+        }
+      ]
+    },
+    {
+      "rank": 31,
+      "title": "浪漫集结体",
+      "artists": [
+        "Ghost (王琳凯)"
+      ],
+      "score": 0.832,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 80
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 18
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "title": "慌啥子嘛 (赵本山版)",
+      "artists": [
+        "赵本山"
+      ],
+      "score": 0.8,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "title": "冬天又来临",
+      "artists": [
+        "罗言"
+      ],
+      "score": 0.784,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "title": "不必恳求 (Live)",
+      "artists": [
+        "刘宇宁"
+      ],
+      "score": 0.784,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "rank": 35,
+      "title": "纯友谊",
+      "artists": [
+        "徐佳莹"
+      ],
+      "score": 0.776,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 61
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 44
+        }
+      ]
+    },
+    {
+      "rank": 36,
+      "title": "巷口",
+      "artists": [
+        "梓渝"
+      ],
+      "score": 0.776,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "rank": 37,
+      "title": "DEPENDS",
+      "artists": [
+        "XG"
+      ],
+      "score": 0.768,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "rank": 38,
+      "title": "秋雨迟迟",
+      "artists": [
+        "风信子"
+      ],
+      "score": 0.76,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "rank": 39,
+      "title": "陪你一起走天涯",
+      "artists": [
+        "海来阿木"
+      ],
+      "score": 0.752,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 42
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 66
+        }
+      ]
+    },
+    {
+      "rank": 40,
+      "title": "今夜你是否会想起我 (女版)",
+      "artists": [
+        "山野葫芦妹"
+      ],
+      "score": 0.752,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "rank": 41,
+      "title": "情绪河流",
+      "artists": [
+        "金石"
+      ],
+      "score": 0.744,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "rank": 42,
+      "title": "再唱梅花谣",
+      "artists": [
+        "江三丰"
+      ],
+      "score": 0.744,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "rank": 43,
+      "title": "Light the night",
+      "artists": [
+        "小恐龙"
+      ],
+      "score": 0.736,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "rank": 44,
+      "title": "聚集记忆的时间+致我的思春期(你留在过往我无法遗忘) (你留在过往我无法遗忘)",
+      "artists": [
+        "Cc7oo"
+      ],
+      "score": 0.736,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "rank": 45,
+      "title": "慌啥子嘛 (洒脱版)",
+      "artists": [
+        "石敢当"
+      ],
+      "score": 0.736,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "title": "想你的风吹到了冬",
+      "artists": [
+        "烟嗓超哥"
+      ],
+      "score": 0.728,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 85
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 26
+        }
+      ]
+    },
+    {
+      "rank": 47,
+      "title": "冬天又来临",
+      "artists": [
+        "罗言RollFlash"
+      ],
+      "score": 0.728,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "rank": 48,
+      "title": "他一定很爱你 (Live)",
+      "artists": [
+        "陈楚生",
+        "周传雄"
+      ],
+      "score": 0.728,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "rank": 49,
+      "title": "Pale Moonlight",
+      "artists": [
+        "宋骏宇",
+        "S1ent"
+      ],
+      "score": 0.72,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 11
+        }
+      ]
+    },
+    {
+      "rank": 50,
+      "title": "慌啥子嘛 (烟嗓女版)",
+      "artists": [
+        "戎大姨"
+      ],
+      "score": 0.72,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 11
+        }
+      ]
+    },
+    {
+      "rank": 51,
+      "title": "Like You",
+      "artists": [
+        "Yim Siwan"
+      ],
+      "score": 0.704,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 13
+        }
+      ]
+    },
+    {
+      "rank": 52,
+      "title": "污点证人 (Live)",
+      "artists": [
+        "薛之谦"
+      ],
+      "score": 0.696,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 14
+        }
+      ]
+    },
+    {
+      "rank": 53,
+      "title": "窗外的泪光 (窗外照着我的月亮)",
+      "artists": [
+        "浅浅微醺"
+      ],
+      "score": 0.696,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 14
+        }
+      ]
+    },
+    {
+      "rank": 54,
+      "title": "小熊",
+      "artists": [
+        "金志文"
+      ],
+      "score": 0.688,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "rank": 55,
+      "title": "小熊 (请你抱着我抱着我)",
+      "artists": [
+        "金志文"
+      ],
+      "score": 0.688,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "rank": 56,
+      "title": "再也听不到你说的在意",
+      "artists": [
+        "姬吉"
+      ],
+      "score": 0.68,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 16
+        }
+      ]
+    },
+    {
+      "rank": 57,
+      "title": "1000 winters",
+      "artists": [
+        "小北LinY"
+      ],
+      "score": 0.672,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 17
+        }
+      ]
+    },
+    {
+      "rank": 58,
+      "title": "借二两清风",
+      "artists": [
+        "霍东风"
+      ],
+      "score": 0.672,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 17
+        }
+      ]
+    },
+    {
+      "rank": 59,
+      "title": "好日子要勇敢追",
+      "artists": [
+        "章德良"
+      ],
+      "score": 0.664,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 18
+        }
+      ]
+    },
+    {
+      "rank": 60,
+      "title": "GiiiRIP",
+      "artists": [
+        "BIGBANG (빅뱅)"
+      ],
+      "score": 0.656,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 19
+        }
+      ]
+    },
+    {
+      "rank": 61,
+      "title": "没烦恼 (天大的事慢慢说)",
+      "artists": [
+        "听见菩提",
+        "一念禅音"
+      ],
+      "score": 0.656,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 19
+        }
+      ]
+    },
+    {
+      "rank": 62,
+      "title": "死神在揣着玫瑰",
+      "artists": [
+        "金金金金金"
+      ],
+      "score": 0.648,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "rank": 63,
+      "title": "该怎么写我",
+      "artists": [
+        "轻烟大叔"
+      ],
+      "score": 0.648,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "rank": 64,
+      "title": "陪你一起走天涯",
+      "artists": [
+        "周笙"
+      ],
+      "score": 0.648,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "rank": 65,
+      "title": "纹身 (Live)",
+      "artists": [
+        "姚晓棠"
+      ],
+      "score": 0.64,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 69
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 53
+        }
+      ]
+    },
+    {
+      "rank": 66,
+      "title": "Letting Go",
+      "artists": [
+        "那英",
+        "蔡健雅"
+      ],
+      "score": 0.64,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 21
+        }
+      ]
+    },
+    {
+      "rank": 67,
+      "title": "Missing My Lover 2.0",
+      "artists": [
+        "L4NE",
+        "Vex"
+      ],
+      "score": 0.64,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 21
+        }
+      ]
+    },
+    {
+      "rank": 68,
+      "title": "逆勇者",
+      "artists": [
+        "刘二狗"
+      ],
+      "score": 0.632,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 22
+        }
+      ]
+    },
+    {
+      "rank": 69,
+      "title": "无中生有 Ex Nihilo",
+      "artists": [
+        "HOYO-MiX",
+        "當山みれい"
+      ],
+      "score": 0.624,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 23
+        }
+      ]
+    },
+    {
+      "rank": 70,
+      "title": "Dancing in the Dark",
+      "artists": [
+        "A2O SOUL",
+        "A2O"
+      ],
+      "score": 0.624,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 23
+        }
+      ]
+    },
+    {
+      "rank": 71,
+      "title": "喝最烈的酒吹最冷的风 (戎大姨&刘书云)",
+      "artists": [
+        "戎大姨",
+        "刘书云"
+      ],
+      "score": 0.624,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 23
+        }
+      ]
+    },
+    {
+      "rank": 72,
+      "title": "锱铢人",
+      "artists": [
+        "徐佳莹"
+      ],
+      "score": 0.616,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 64
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 61
+        }
+      ]
+    },
+    {
+      "rank": 73,
+      "title": "走你",
+      "artists": [
+        "肖白_"
+      ],
+      "score": 0.616,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 24
+        }
+      ]
+    },
+    {
+      "rank": 74,
+      "title": "如果有一天我不再等你",
+      "artists": [
+        "赵赵呀"
+      ],
+      "score": 0.616,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 24
+        }
+      ]
+    },
+    {
+      "rank": 75,
+      "title": "二十几",
+      "artists": [
+        "L13"
+      ],
+      "score": 0.608,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 25
+        }
+      ]
+    },
+    {
+      "rank": 76,
+      "title": "Love is Blind (Feat. Jung Kook of BTS)",
+      "artists": [
+        "Code Kunst",
+        "Jung Kook"
+      ],
+      "score": 0.6,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 26
+        }
+      ]
+    },
+    {
+      "rank": 77,
+      "title": "窗外的泪光 (你看那窗外照着我的月亮)",
+      "artists": [
+        "烟嗓船长"
+      ],
+      "score": 0.6,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 26
+        }
+      ]
+    },
+    {
+      "rank": 78,
+      "title": "Light the night（点亮夜晚）",
+      "artists": [
+        "小恐龙"
+      ],
+      "score": 0.592,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 27
+        }
+      ]
+    },
+    {
+      "rank": 79,
+      "title": "错付的深情 (李宗斌&一凡)",
+      "artists": [
+        "李宗斌",
+        "一凡"
+      ],
+      "score": 0.592,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 27
+        }
+      ]
+    },
+    {
+      "rank": 80,
+      "title": "day after day",
+      "artists": [
+        "Venoflame"
+      ],
+      "score": 0.584,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 28
+        }
+      ]
+    },
+    {
+      "rank": 81,
+      "title": "宿命之外",
+      "artists": [
+        "时代少年团"
+      ],
+      "score": 0.584,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 28
+        }
+      ]
+    },
+    {
+      "rank": 82,
+      "title": "窗外的泪光 (烟嗓版)",
+      "artists": [
+        "烟嗓安野"
+      ],
+      "score": 0.584,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 28
+        }
+      ]
+    },
+    {
+      "rank": 83,
+      "title": "白日梦醒",
+      "artists": [
+        "莫文文"
+      ],
+      "score": 0.576,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 99
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 31
+        }
+      ]
+    },
+    {
+      "rank": 84,
+      "title": "Go Easy",
+      "artists": [
+        "Dua Lipa"
+      ],
+      "score": 0.576,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 56
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 74
+        }
+      ]
+    },
+    {
+      "rank": 85,
+      "title": "POSE",
+      "artists": [
+        "刘宇"
+      ],
+      "score": 0.576,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 29
+        }
+      ]
+    },
+    {
+      "rank": 86,
+      "title": "为什么你不在 (女版)",
+      "artists": [
+        "星T123"
+      ],
+      "score": 0.568,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 30
+        }
+      ]
+    },
+    {
+      "rank": 87,
+      "title": "回到你身边 (不插电)",
+      "artists": [
+        "h3R3"
+      ],
+      "score": 0.56,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 31
+        }
+      ]
+    },
+    {
+      "rank": 88,
+      "title": "你猜",
+      "artists": [
+        "刘回"
+      ],
+      "score": 0.552,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 32
+        }
+      ]
+    },
+    {
+      "rank": 89,
+      "title": "爱是神明",
+      "artists": [
+        "王赫野"
+      ],
+      "score": 0.552,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 32
+        }
+      ]
+    },
+    {
+      "rank": 90,
+      "title": "烦啥子烦",
+      "artists": [
+        "陈瑞",
+        "刘荣勋（孟孟）"
+      ],
+      "score": 0.552,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 32
+        }
+      ]
+    },
+    {
+      "rank": 91,
+      "title": "浪人琵琶（我的思念似六月里的小雨）",
+      "artists": [
+        "奶酪ovo"
+      ],
+      "score": 0.544,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 55
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 79
+        }
+      ]
+    },
+    {
+      "rank": 92,
+      "title": "不是我不珍惜",
+      "artists": [
+        "老板"
+      ],
+      "score": 0.544,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 33
+        }
+      ]
+    },
+    {
+      "rank": 93,
+      "title": "如果有一天我不再等你 (刘书云&戎大姨)",
+      "artists": [
+        "刘书云",
+        "戎大姨"
+      ],
+      "score": 0.544,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 33
+        }
+      ]
+    },
+    {
+      "rank": 94,
+      "title": "谁当好情人",
+      "artists": [
+        "日落烟醺"
+      ],
+      "score": 0.536,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐新歌榜",
+          "rank": 34
+        }
+      ]
+    },
+    {
+      "rank": 95,
+      "title": "任天堂",
+      "artists": [
+        "G.E.M.邓紫棋"
+      ],
+      "score": 0.528,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 68
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 68
+        }
+      ]
+    },
+    {
+      "rank": 96,
+      "title": "无人知晓的我",
+      "artists": [
+        "Eric周兴哲"
+      ],
+      "score": 0.528,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 35
+        }
+      ]
+    },
+    {
+      "rank": 97,
+      "title": "City Blue",
+      "artists": [
+        "Mili"
+      ],
+      "score": 0.52,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 36
+        }
+      ]
+    },
+    {
+      "rank": 98,
+      "title": "慌啥子嘛",
+      "artists": [
+        "GooGoo"
+      ],
+      "score": 0.52,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 36
+        }
+      ]
+    },
+    {
+      "rank": 99,
+      "title": "The Moment You Saw Me",
+      "artists": [
+        "米卡"
+      ],
+      "score": 0.512,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐新歌榜",
+          "rank": 37
+        }
+      ]
+    },
+    {
+      "rank": 100,
+      "title": "亲密有间",
+      "artists": [
+        "张靓颖"
+      ],
+      "score": 0.512,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·新歌",
+          "rank": 37
+        }
+      ]
+    }
+  ]
+}

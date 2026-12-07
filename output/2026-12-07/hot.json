@@ -1,0 +1,1950 @@
+{
+  "week": "2026-12-07",
+  "chart_type": "hot",
+  "chart_label": "热歌榜",
+  "limit": 100,
+  "generated_at": "2026-12-07T09:41:25Z",
+  "source_platforms": [
+    "apple",
+    "deezer",
+    "kugou",
+    "netease",
+    "qq"
+  ],
+  "item_count": 100,
+  "items": [
+    {
+      "rank": 1,
+      "title": "我不难过",
+      "artists": [
+        "孙燕姿"
+      ],
+      "score": 3.432,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 4
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 4
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "天龙八部之宿敌",
+      "artists": [
+        "许嵩"
+      ],
+      "score": 3.42,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 7
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 3
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "愿与愁",
+      "artists": [
+        "林俊杰"
+      ],
+      "score": 3.36,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 5
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 5
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 13
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "成全",
+      "artists": [
+        "江辰"
+      ],
+      "score": 3.06,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 8
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 35
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Call your name <Gv>",
+      "artists": [
+        "澤野弘之",
+        "R!N",
+        "Gemie"
+      ],
+      "score": 2.7,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 41
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 14
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 23
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "甲乙丙丁 (你我怎么两清)",
+      "artists": [
+        "李佳薇"
+      ],
+      "score": 2.664,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 22
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 21
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 38
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "title": "我还想她",
+      "artists": [
+        "林俊杰"
+      ],
+      "score": 2.568,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 59
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 8
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 22
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "title": "我好想你 (苏打绿版)",
+      "artists": [
+        "苏打绿"
+      ],
+      "score": 2.532,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 26
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 42
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 24
+        }
+      ]
+    },
+    {
+      "rank": 9,
+      "title": "我怀念的",
+      "artists": [
+        "孙燕姿"
+      ],
+      "score": 2.508,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 18
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 6
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 70
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "title": "恋人",
+      "artists": [
+        "李荣浩"
+      ],
+      "score": 2.436,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 12
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 11
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 77
+        }
+      ]
+    },
+    {
+      "rank": 11,
+      "title": "一眼万年",
+      "artists": [
+        "林俊杰"
+      ],
+      "score": 2.34,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 1
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "rank": 12,
+      "title": "开始懂了",
+      "artists": [
+        "孙燕姿"
+      ],
+      "score": 2.22,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 50
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 17
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 51
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "title": "雨爱",
+      "artists": [
+        "杨丞琳"
+      ],
+      "score": 2.196,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 44
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 9
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 67
+        }
+      ]
+    },
+    {
+      "rank": 14,
+      "title": "发如雪",
+      "artists": [
+        "周杰伦"
+      ],
+      "score": 2.16,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 10
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 12
+        }
+      ]
+    },
+    {
+      "rank": 15,
+      "title": "左转灯 (1000 Times +1)",
+      "artists": [
+        "派伟俊",
+        "mac ova seas"
+      ],
+      "score": 2.136,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 11
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 50
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 64
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "title": "time machine (feat. aren park)",
+      "artists": [
+        "mj apanay",
+        "aren park"
+      ],
+      "score": 2.112,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 13
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 13
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "title": "All I Want for Christmas Is You",
+      "artists": [
+        "Mariah Carey"
+      ],
+      "score": 2.106,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 1
+        },
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "rank": 18,
+      "title": "Choosin' Texas",
+      "artists": [
+        "Ella Langley"
+      ],
+      "score": 2.0628,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 9
+        },
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "rank": 19,
+      "title": "Underneath the Tree",
+      "artists": [
+        "Kelly Clarkson"
+      ],
+      "score": 2.0196,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 4
+        },
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 11
+        }
+      ]
+    },
+    {
+      "rank": 20,
+      "title": "白日梦醒",
+      "artists": [
+        "周太初"
+      ],
+      "score": 1.956,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 38
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "title": "雨过后的风景",
+      "artists": [
+        "Dizzy Dizzo (蔡诗芸)"
+      ],
+      "score": 1.932,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 25
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 33
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 84
+        }
+      ]
+    },
+    {
+      "rank": 22,
+      "title": "趁早",
+      "artists": [
+        "张惠妹"
+      ],
+      "score": 1.92,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 24
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 18
+        }
+      ]
+    },
+    {
+      "rank": 23,
+      "title": "特别的人",
+      "artists": [
+        "方大同"
+      ],
+      "score": 1.86,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 32
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "title": "玻璃",
+      "artists": [
+        "Gareth.T"
+      ],
+      "score": 1.836,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 17
+        },
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 88
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 45
+        }
+      ]
+    },
+    {
+      "rank": 25,
+      "title": "失眠",
+      "artists": [
+        "Suki刘舒妤"
+      ],
+      "score": 1.824,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 27
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 36
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 88
+        }
+      ]
+    },
+    {
+      "rank": 26,
+      "title": "我好像在哪见过你",
+      "artists": [
+        "薛之谦"
+      ],
+      "score": 1.812,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 94
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 14
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 44
+        }
+      ]
+    },
+    {
+      "rank": 27,
+      "title": "慌啥子嘛",
+      "artists": [
+        "赵本山"
+      ],
+      "score": 1.812,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 47
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "rank": 28,
+      "title": "Always Online",
+      "artists": [
+        "林俊杰"
+      ],
+      "score": 1.8,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 48
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 7
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 98
+        }
+      ]
+    },
+    {
+      "rank": 29,
+      "title": "演员",
+      "artists": [
+        "薛之谦"
+      ],
+      "score": 1.716,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 63
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 16
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 81
+        }
+      ]
+    },
+    {
+      "rank": 30,
+      "title": "Please Come Home for Christmas",
+      "artists": [
+        "Eagles"
+      ],
+      "score": 1.6848,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 41
+        },
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "rank": 31,
+      "title": "出现又离开 (Live)",
+      "artists": [
+        "梁博"
+      ],
+      "score": 1.68,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 55
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 55
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 53
+        }
+      ]
+    },
+    {
+      "rank": 32,
+      "title": "谢谢一辈子",
+      "artists": [
+        "成龙"
+      ],
+      "score": 1.656,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 92
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 30
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 43
+        }
+      ]
+    },
+    {
+      "rank": 33,
+      "title": "情歌",
+      "artists": [
+        "梁静茹"
+      ],
+      "score": 1.644,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 72
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 19
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 75
+        }
+      ]
+    },
+    {
+      "rank": 34,
+      "title": "红色高跟鞋",
+      "artists": [
+        "蔡健雅"
+      ],
+      "score": 1.632,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 46
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "rank": 35,
+      "title": "BbY WOW",
+      "artists": [
+        "KAROL G"
+      ],
+      "score": 1.566,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 30
+        },
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 27
+        }
+      ]
+    },
+    {
+      "rank": 36,
+      "title": "幻听",
+      "artists": [
+        "许嵩"
+      ],
+      "score": 1.548,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 26
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 47
+        }
+      ]
+    },
+    {
+      "rank": 37,
+      "title": "认真的雪",
+      "artists": [
+        "薛之谦"
+      ],
+      "score": 1.548,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 28
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 45
+        }
+      ]
+    },
+    {
+      "rank": 38,
+      "title": "Feliz Navidad",
+      "artists": [
+        "José Feliciano"
+      ],
+      "score": 1.512,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 43
+        },
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 19
+        }
+      ]
+    },
+    {
+      "rank": 39,
+      "title": "唯一",
+      "artists": [
+        "G.E.M.邓紫棋"
+      ],
+      "score": 1.488,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 49
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 29
+        }
+      ]
+    },
+    {
+      "rank": 40,
+      "title": "99",
+      "artists": [
+        "TizzyT"
+      ],
+      "score": 1.332,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 2
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 89
+        }
+      ]
+    },
+    {
+      "rank": 41,
+      "title": "Housewife",
+      "artists": [
+        "Tate McRae"
+      ],
+      "score": 1.3284,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 44
+        },
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 35
+        }
+      ]
+    },
+    {
+      "rank": 42,
+      "title": "White Christmas",
+      "artists": [
+        "Bing Crosby"
+      ],
+      "score": 1.3068,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 61
+        },
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "rank": 43,
+      "title": "Christmas (Baby Please Come Home)",
+      "artists": [
+        "Darlene Love"
+      ],
+      "score": 1.3068,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 32
+        },
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 49
+        }
+      ]
+    },
+    {
+      "rank": 44,
+      "title": "Sleigh Ride",
+      "artists": [
+        "The Ronettes"
+      ],
+      "score": 1.2852,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 8
+        },
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 75
+        }
+      ]
+    },
+    {
+      "rank": 45,
+      "title": "Run Rudolph Run",
+      "artists": [
+        "Chuck Berry"
+      ],
+      "score": 1.2852,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 51
+        },
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 32
+        }
+      ]
+    },
+    {
+      "rank": 46,
+      "title": "九张机",
+      "artists": [
+        "叶炫清"
+      ],
+      "score": 1.272,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 31
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 72
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 94
+        }
+      ]
+    },
+    {
+      "rank": 47,
+      "title": "茉茉",
+      "artists": [
+        "Nzwin 黄跃成"
+      ],
+      "score": 1.26,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 14
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 83
+        }
+      ]
+    },
+    {
+      "rank": 48,
+      "title": "Step into Christmas",
+      "artists": [
+        "Elton John"
+      ],
+      "score": 1.2528,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 70
+        },
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 16
+        }
+      ]
+    },
+    {
+      "rank": 49,
+      "title": "Last Christmas",
+      "artists": [
+        "Wham!"
+      ],
+      "score": 1.242,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 45
+        },
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 42
+        }
+      ]
+    },
+    {
+      "rank": 50,
+      "title": "take me home (4 christmas)",
+      "artists": [
+        "Olivia Rodrigo"
+      ],
+      "score": 1.2204,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 80
+        },
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "rank": 51,
+      "title": "This Christmas",
+      "artists": [
+        "Donny Hathaway"
+      ],
+      "score": 1.2204,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 55
+        },
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 34
+        }
+      ]
+    },
+    {
+      "rank": 52,
+      "title": "It's the Most Wonderful Time of the Year",
+      "artists": [
+        "Andy Williams"
+      ],
+      "score": 1.2096,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 17
+        },
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 73
+        }
+      ]
+    },
+    {
+      "rank": 53,
+      "title": "素颜",
+      "artists": [
+        "许嵩",
+        "何曼婷"
+      ],
+      "score": 1.2,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 68
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 34
+        }
+      ]
+    },
+    {
+      "rank": 54,
+      "title": "海屿你",
+      "artists": [
+        "马也_Crabbit"
+      ],
+      "score": 1.2,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "rank": 55,
+      "title": "연애의 조건 (LOVE OPTIONS) (恋爱的条件)",
+      "artists": [
+        "BESTie (베스티)"
+      ],
+      "score": 1.188,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "rank": 56,
+      "title": "再唱梅花谣",
+      "artists": [
+        "江三丰"
+      ],
+      "score": 1.188,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "rank": 57,
+      "title": "stupid song",
+      "artists": [
+        "Olivia Rodrigo"
+      ],
+      "score": 1.1772,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 46
+        },
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 47
+        }
+      ]
+    },
+    {
+      "rank": 58,
+      "title": "罗生门（Follow）",
+      "artists": [
+        "梨冻紧",
+        "Wiz_H张子豪"
+      ],
+      "score": 1.176,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "rank": 59,
+      "title": "小熊 (依然依然)",
+      "artists": [
+        "金志文"
+      ],
+      "score": 1.176,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "rank": 60,
+      "title": "Rudolph the Red-Nosed Reindeer",
+      "artists": [
+        "Gene Autry"
+      ],
+      "score": 1.1556,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 28
+        },
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 67
+        }
+      ]
+    },
+    {
+      "rank": 61,
+      "title": "降温",
+      "artists": [
+        "Zzh"
+      ],
+      "score": 1.14,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "rank": 62,
+      "title": "窗外的泪光 (窗外照着我的月亮)",
+      "artists": [
+        "浅浅微醺"
+      ],
+      "score": 1.128,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "rank": 63,
+      "title": "刻在我心底的名字",
+      "artists": [
+        "卢广仲"
+      ],
+      "score": 1.104,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 56
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 54
+        }
+      ]
+    },
+    {
+      "rank": 64,
+      "title": "两 难",
+      "artists": [
+        "加木"
+      ],
+      "score": 1.104,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 9
+        }
+      ]
+    },
+    {
+      "rank": 65,
+      "title": "如果呢",
+      "artists": [
+        "郑润泽"
+      ],
+      "score": 1.092,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "rank": 66,
+      "title": "慌啥子嘛",
+      "artists": [
+        "村口吴老二"
+      ],
+      "score": 1.092,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "rank": 67,
+      "title": "Dracula (with JENNIE)",
+      "artists": [
+        "Tame Impala"
+      ],
+      "score": 1.08,
+      "appearances": [
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "rank": 68,
+      "title": "陪你一起走天涯",
+      "artists": [
+        "周笙"
+      ],
+      "score": 1.08,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 11
+        }
+      ]
+    },
+    {
+      "rank": 69,
+      "title": "Jingle Bell Rock",
+      "artists": [
+        "Bobby Helms"
+      ],
+      "score": 1.0692,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "rank": 70,
+      "title": "慌啥子嘛 (赵本山版)",
+      "artists": [
+        "赵本山"
+      ],
+      "score": 1.068,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 12
+        }
+      ]
+    },
+    {
+      "rank": 71,
+      "title": "VOGUE (feat. FKA twigs & Tame Impala)",
+      "artists": [
+        "Don Toliver"
+      ],
+      "score": 1.0584,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "rank": 72,
+      "title": "Boston",
+      "artists": [
+        "STELLA LEFTY"
+      ],
+      "score": 1.0584,
+      "appearances": [
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 3
+        }
+      ]
+    },
+    {
+      "rank": 73,
+      "title": "Christmas Time Is Here",
+      "artists": [
+        "Vince Guaraldi Trio"
+      ],
+      "score": 1.0476,
+      "appearances": [
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 4
+        }
+      ]
+    },
+    {
+      "rank": 74,
+      "title": "坏女孩",
+      "artists": [
+        "徐良",
+        "小凌"
+      ],
+      "score": 1.044,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 44
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 71
+        }
+      ]
+    },
+    {
+      "rank": 75,
+      "title": "Let It Snow! Let It Snow! Let It Snow!",
+      "artists": [
+        "Dean Martin"
+      ],
+      "score": 1.0368,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 21
+        },
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 85
+        }
+      ]
+    },
+    {
+      "rank": 76,
+      "title": "MSG (feat. SZA)",
+      "artists": [
+        "Don Toliver"
+      ],
+      "score": 1.0368,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 5
+        }
+      ]
+    },
+    {
+      "rank": 77,
+      "title": "遐想",
+      "artists": [
+        "郑润泽"
+      ],
+      "score": 1.032,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "rank": 78,
+      "title": "不必恳求 (Live)",
+      "artists": [
+        "刘宇宁"
+      ],
+      "score": 1.032,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 15
+        }
+      ]
+    },
+    {
+      "rank": 79,
+      "title": "CENTERSTAGE",
+      "artists": [
+        "Don Toliver"
+      ],
+      "score": 1.026,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 6
+        }
+      ]
+    },
+    {
+      "rank": 80,
+      "title": "江南",
+      "artists": [
+        "林俊杰"
+      ],
+      "score": 1.02,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 22
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 95
+        }
+      ]
+    },
+    {
+      "rank": 81,
+      "title": "遇见",
+      "artists": [
+        "孙燕姿"
+      ],
+      "score": 1.02,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 32
+        },
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 85
+        }
+      ]
+    },
+    {
+      "rank": 82,
+      "title": "于是",
+      "artists": [
+        "郑润泽"
+      ],
+      "score": 1.02,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 16
+        }
+      ]
+    },
+    {
+      "rank": 83,
+      "title": "我心咋能不慌呢",
+      "artists": [
+        "小法哥"
+      ],
+      "score": 1.02,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 16
+        }
+      ]
+    },
+    {
+      "rank": 84,
+      "title": "$100,000,000",
+      "artists": [
+        "Don Toliver"
+      ],
+      "score": 1.0152,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "rank": 85,
+      "title": "Little Drummer Boy",
+      "artists": [
+        "Low"
+      ],
+      "score": 1.0152,
+      "appearances": [
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 7
+        }
+      ]
+    },
+    {
+      "rank": 86,
+      "title": "富士山下",
+      "artists": [
+        "陈奕迅"
+      ],
+      "score": 1.008,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 71
+        },
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 47
+        }
+      ]
+    },
+    {
+      "rank": 87,
+      "title": "연애의 조건 (恋爱的条件)",
+      "artists": [
+        "BESTie"
+      ],
+      "score": 1.008,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 17
+        }
+      ]
+    },
+    {
+      "rank": 88,
+      "title": "Hey Skinny Santa!",
+      "artists": [
+        "JD McPherson"
+      ],
+      "score": 1.0044,
+      "appearances": [
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 8
+        }
+      ]
+    },
+    {
+      "rank": 89,
+      "title": "爱错",
+      "artists": [
+        "王力宏"
+      ],
+      "score": 0.996,
+      "appearances": [
+        {
+          "platform": "qq",
+          "label": "QQ音乐巅峰榜·热歌",
+          "rank": 18
+        }
+      ]
+    },
+    {
+      "rank": 90,
+      "title": "忘不掉的你",
+      "artists": [
+        "h3R3"
+      ],
+      "score": 0.984,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 19
+        }
+      ]
+    },
+    {
+      "rank": 91,
+      "title": "该怎么写我",
+      "artists": [
+        "沈才华"
+      ],
+      "score": 0.984,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 19
+        }
+      ]
+    },
+    {
+      "rank": 92,
+      "title": "NEW LIFE (feat. Ye)",
+      "artists": [
+        "Don Toliver"
+      ],
+      "score": 0.9828,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "rank": 93,
+      "title": "Carol of the Bells (From \"Home Alone\" Soundtrack)",
+      "artists": [
+        "John Williams"
+      ],
+      "score": 0.9828,
+      "appearances": [
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 10
+        }
+      ]
+    },
+    {
+      "rank": 94,
+      "title": "Nicole Kidman",
+      "artists": [
+        "ADÉLA"
+      ],
+      "score": 0.972,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 79
+        },
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 33
+        }
+      ]
+    },
+    {
+      "rank": 95,
+      "title": "Rockin' Around the Christmas Tree (Single)",
+      "artists": [
+        "Brenda Lee"
+      ],
+      "score": 0.972,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 11
+        }
+      ]
+    },
+    {
+      "rank": 96,
+      "title": "明知故犯",
+      "artists": [
+        "Max李玄"
+      ],
+      "score": 0.972,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "rank": 97,
+      "title": "时过境迁",
+      "artists": [
+        "苏艺馨Chency"
+      ],
+      "score": 0.972,
+      "appearances": [
+        {
+          "platform": "kugou",
+          "label": "酷狗音乐TOP500",
+          "rank": 20
+        }
+      ]
+    },
+    {
+      "rank": 98,
+      "title": "Crème Brûlée (feat. YoungBoy Never Broke Again)",
+      "artists": [
+        "Don Toliver"
+      ],
+      "score": 0.9612,
+      "appearances": [
+        {
+          "platform": "apple",
+          "label": "Apple Music 美国热歌榜",
+          "rank": 12
+        }
+      ]
+    },
+    {
+      "rank": 99,
+      "title": "Blue Christmas",
+      "artists": [
+        "Elvis Presley"
+      ],
+      "score": 0.9612,
+      "appearances": [
+        {
+          "platform": "deezer",
+          "label": "Deezer 全球热歌榜",
+          "rank": 12
+        }
+      ]
+    },
+    {
+      "rank": 100,
+      "title": "一半一半",
+      "artists": [
+        "Top Barry",
+        "INDEcompany"
+      ],
+      "score": 0.96,
+      "appearances": [
+        {
+          "platform": "netease",
+          "label": "网易云音乐热歌榜",
+          "rank": 21
+        }
+      ]
+    }
+  ]
+}
